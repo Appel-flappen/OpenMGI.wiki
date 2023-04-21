@@ -1,1 +1,2 @@
+__TOC__
 [[Documentation]]
