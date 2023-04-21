@@ -1,2 +1,2 @@
-__TOC__
+<Navigation()>
 [[Documentation]]
