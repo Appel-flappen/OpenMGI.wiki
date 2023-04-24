@@ -7,7 +7,7 @@ Download the files you need here, software, update manual and drivers.
 # Instructions
 
 1. Backup old MGI installation probably in C:\MGISP-960 (copy on to drive)
-2. Windows was reinstalled
+2. Reinstall Windows if you wish
 3. the new MGI software was installed
 4. follow the update guide pdf from MGI, replace configs.
     1. Check the new `pos.json`, you will likely need to replace it with the old one. (if they are different, use the old one.)
@@ -24,4 +24,4 @@ Download the files you need here, software, update manual and drivers.
     3. each time, save the change to the file and then launch the software to try and initialize.
     4. when it initializes successfully, then the correct COM port has been found
     5. Go to the temp control and test the hot plate to make sure it works.
-9. Fin
+9. _Fin_
